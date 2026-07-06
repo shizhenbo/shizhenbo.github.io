@@ -14,8 +14,8 @@ redirect_from:
 # ⛹️ Personal Profile
 👔 <span style="font-family: 'Times New Roman', serif; font-weight: bold; font-size: 19px;">Research Associate Professor</span>, School of Computer Science and Technology, University of Science and Technology of China
 
-The main research directions of our group include the foundational theory and architecture of large models, AI for Science, and computer vision.
-Currently, my research group consists of postdoctoral researchers, doctoral students, and master’s students.
+The main research directions of our group include the foundational theory and architecture of large models, AI for Science, Quantum Machine Learning, Quantum Computing and computer vision.
+Currently, our research group consists of postdoctoral researchers, doctoral students, and master’s students.
 If you are passionate about exploration, you are welcome to join my research team, and we will make new discoveries together.
 My life motto: Life lies in exploration and reflection.
 
@@ -28,12 +28,15 @@ My life motto: Life lies in exploration and reflection.
 # 💡 Research Directions
 - Foundational Theory and Architecture of Large Models
 - AI for Science
+- Quantum Machine Learning
+- Quantum Computing
 - Computer Vision
 
 
 # 🔥 Selected News
-- *2025.9*: One paper has been accepted by NeurIPS 2025.
-- *2025.7*: One paper has been accepted by TDSC.
+- *2026.06*: One paper has been accepted by ECCV 2026.
+- *2025.09*: One paper has been accepted by NeurIPS 2025.
+- *2025.07*: One paper has been accepted by TDSC.
 - *2024.12*: Three papers have been accepted by AAAI 2025.
 - *2024.10*: Selected as representative of BRICS Young Scientists.
 - *2024.07*: One paper has been accepted by ACM MM 2024.
@@ -45,6 +48,8 @@ My life motto: Life lies in exploration and reflection.
 
 # 📝 Selected Publications 
 
+- Haoran Wang, Shaoliang Ye, Shaowei Wang, Hanyi Wang, **Zhenbo Shi** and Wei Yang. Decoupling the Dual Impact of NISQ Noise on Quantum Adversarial Robustness. Entropy. 2026, 28(7), 719; https://doi.org/10.3390/e28070719. (Q1)
+- Yuxuan Zhang, Shuchang Wang, Xiaoman Liu, **Zhenbo Shi**, Zhidong Yu, Wei Song, and Wei Yang. "Rethinking Adversary in Semantic Segmentation: An Out-of-Distribution Perspective", in 2026 European Conference on Computer Vision. (**CCF B**🎉)
 - Yuxuan Zhang, **Zhenbo Shi***, Han ye, Shuchang Wang, Zhidong Yu, Shaowei Wang, Wei Yang. "Leaving No OOD Instance Behind: Instance-Level OOD Fine-Tuning for Anomaly Segmentation". in 2025 Annual Conference on Neural Information Processing Systems. (**CCF A**🎉)
 - Zhidong Yu, Xiaoman Liu, Jiajun Hu, **Zhenbo Shi***, Wei Yang. "AAKR: Adversarial Attack-based Knowledge Retention for Continual Semantic Segmentation". in 2025 Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
 - Yuxuan Zhang, **Zhenbo Shi***, Shuchang Wang, Wei Yang, Shaowei Wang, Yinxing Xue. "RP-PGD: Boosting Segmentation Robustness with a Region-and-Prototype Based Adversarial Attack". in 2025 Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
