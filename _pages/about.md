@@ -16,8 +16,8 @@ redirect_from:
 
 The main research directions of our group include the foundational theory and architecture of large models, AI for Science, Quantum Machine Learning, Quantum Computing and computer vision.
 Currently, our research group consists of postdoctoral researchers, doctoral students, and master’s students.
-If you are passionate about exploration, you are welcome to join my research team, and we will make new discoveries together.
-My life motto: Life lies in exploration and reflection.
+If you are passionate about exploration, you are welcome to join our research team, and we will make new discoveries together.
+
 
 **E-mail**: zbshi@ustc.edu.cn
 
@@ -48,6 +48,7 @@ My life motto: Life lies in exploration and reflection.
 
 # 📝 Selected Publications 
 
+- Shiyu Ji, Wanyu Shen, Wangyu Liu, Zhiyuan Hu, Di Peng, Weiwei Wu, Rui Huang, **Zhenbo Shi**, Wenying Wang, Yilong Si, Yue Zhou, Can Xiong, Liang Fang, Xuan Zhang, Zhengwei Hou, Gengxin Liu*, Zhikun Wu*, Hao Zhang*, Yuen Wu*. Viscoelasticity-guided covalent assembly of atomically precise nanoclusters via nitrene-mediated two-photon lithography. **Nature Communications**. 
 - Haoran Wang, Shaoliang Ye, Shaowei Wang, Hanyi Wang, **Zhenbo Shi** and Wei Yang. Decoupling the Dual Impact of NISQ Noise on Quantum Adversarial Robustness. Entropy. 2026, 28(7), 719; https://doi.org/10.3390/e28070719. (Q1)
 - Yuxuan Zhang, Shuchang Wang, Xiaoman Liu, **Zhenbo Shi**, Zhidong Yu, Wei Song, and Wei Yang. "Rethinking Adversary in Semantic Segmentation: An Out-of-Distribution Perspective", in 2026 European Conference on Computer Vision. (**CCF B**🎉)
 - Yuxuan Zhang, **Zhenbo Shi***, Han ye, Shuchang Wang, Zhidong Yu, Shaowei Wang, Wei Yang. "Leaving No OOD Instance Behind: Instance-Level OOD Fine-Tuning for Anomaly Segmentation". in 2025 Annual Conference on Neural Information Processing Systems. (**CCF A**🎉)
@@ -81,6 +82,8 @@ My life motto: Life lies in exploration and reflection.
 - Selected into the Xiaomi Young Talents Program.(小米青年学者)
 
 # 💡 Projects
+-  National Natural Science Foundation of China (Study on the Mechanism of Performance Shift and Pareto Efficiency Frontier of Large Models under Out-of-Distribution Generalization) (主持)
+-  Undertaking the special mission of the Chinese Academy of Sciences to seize the high ground in science and technology. 
 -  National Natural Science Foundation of China (T Department Comprehensive Research Special Project) (主持)
 -  CCF-Baidu Open Fund (主持)
 -  Youth Innovation Fund of University of Science and Technology of China (主持)
