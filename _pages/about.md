@@ -21,7 +21,7 @@ If you are passionate about exploration, you are welcome to join our research te
 
 **E-mail**: zbshi@ustc.edu.cn
 
-**Course**: Quantum Computing and Machine Learning
+**Course**: Combinatorics; Quantum Computing and Machine Learning
  
 **Office Location**: Science and Technology Laboratory Building, West District, USTC (科大西区科技实验楼西楼)
 
@@ -34,6 +34,9 @@ If you are passionate about exploration, you are welcome to join our research te
 
 
 # 🔥 Selected News
+- *2026.12*: Three papers have been accepted by AAAI 2027.
+- *2026.12*: One paper has been accepted by Cybersecurity.
+- *2026.09*: One paper has been accepted by NeurIPS 2026.
 - *2026.06*: One paper has been accepted by ECCV 2026.
 - *2025.09*: One paper has been accepted by NeurIPS 2025.
 - *2025.07*: One paper has been accepted by TDSC.
@@ -47,13 +50,16 @@ If you are passionate about exploration, you are welcome to join our research te
 - *2021.07*: One paper has been accepted by ICCV 2021.
 
 # 📝 Selected Publications 
-
+- Yuxuan Zhang, Wei Song, Zhi Liu, Shuchang Wang, Xiaoman Liu, Jiajun Hu, Zhidong Yu, **Zhenbo Shi**, Wei Yang. "SegPure: Test-Time Puriﬁcation for Robust Semantic Segmentation Against Adversarial Attacks". 41st Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
+- Yuxuan Zhang, Shuchang Wang, **Zhenbo Shi**, Xiaoman Liu, Jiajun Hu, Zhidong Yu, Wei Song, Wei Yang. Prompt Ensemble Image Purification for Test-time Adversarial Robustness of CLIP. in 2026 Annual Conference on Neural Information Processing Systems. (**CCF A**🎉)
 - Shiyu Ji, Wanyu Shen, Wangyu Liu, Zhiyuan Hu, Di Peng, Weiwei Wu, Rui Huang, **Zhenbo Shi**, Wenying Wang, Yilong Si, Yue Zhou, Can Xiong, Liang Fang, Xuan Zhang, Zhengwei Hou, Gengxin Liu*, Zhikun Wu*, Hao Zhang*, Yuen Wu*. Viscoelasticity-guided covalent assembly of atomically precise nanoclusters via nitrene-mediated two-photon lithography. **Nature Communications**. 
 - Haoran Wang, Shaoliang Ye, Shaowei Wang, Hanyi Wang, **Zhenbo Shi** and Wei Yang. Decoupling the Dual Impact of NISQ Noise on Quantum Adversarial Robustness. Entropy. 2026, 28(7), 719; https://doi.org/10.3390/e28070719. (Q1)
 - Yuxuan Zhang, Shuchang Wang, Xiaoman Liu, **Zhenbo Shi**, Zhidong Yu, Wei Song, and Wei Yang. "Rethinking Adversary in Semantic Segmentation: An Out-of-Distribution Perspective", in 2026 European Conference on Computer Vision. (**CCF B**🎉)
 - Yuxuan Zhang, **Zhenbo Shi***, Han ye, Shuchang Wang, Zhidong Yu, Shaowei Wang, Wei Yang. "Leaving No OOD Instance Behind: Instance-Level OOD Fine-Tuning for Anomaly Segmentation". in 2025 Annual Conference on Neural Information Processing Systems. (**CCF A**🎉)
 - Zhidong Yu, Xiaoman Liu, Jiajun Hu, **Zhenbo Shi***, Wei Yang. "AAKR: Adversarial Attack-based Knowledge Retention for Continual Semantic Segmentation". in 2025 Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
 - Yuxuan Zhang, **Zhenbo Shi***, Shuchang Wang, Wei Yang, Shaowei Wang, Yinxing Xue. "RP-PGD: Boosting Segmentation Robustness with a Region-and-Prototype Based Adversarial Attack". in 2025 Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
+- **Zhenbo Shi**, Hao Li, Xiaoman Liu, Yuxuan Zhang, Zhidong Yu, Wei Yang, Liusheng Huang. “The Illusion of Alignment: Subverting Multimodal Models with Adversarial Mimicry”. Cybersecurity. (**CCF B**🎉)
+- **Zhenbo Shi**, Hao Li, Enyu Zhou, Yuxuan Zhang, Zhidong Yu, Wei Yang, Liusheng Huang. "More than just a vote: counterfactual probing and evidence-based consensus in deep ensembles". Frontiers of Computer Science. (**CCF B**🎉)
 - **Zhenbo Shi**, Zhidong Yu, Yuxuan Zhang, Wei Yang, Liusheng Huang. "A Unified Perspective from Diffuse Deviation to Target Hijacking". in IEEE Transactions on Dependable and Secure Computing. (**CCF A**🎉)
 - **Zhenbo Shi**, Xiaoman Liu, Yuxuan Zhang, Shuchang Wang, Rui Shu, Zhidong Yu, Wei Yang, Liusheng Huang. "Stop Diverse OOD Attacks: Knowledge Ensemble for Reliable Defense". in 2025 Proceedings of the AAAI Conference on Artificial Intelligence. (**CCF A**🎉)
 - **Zhenbo Shi**, Zhidong Yu, Yuxuan Zhang, Shuchang Wang, Xiaoman Liu, Wei Yang, Liusheng Huang. "Tip the Scales: Achieving Balance in Adversarial Examples Across Modalities". in 2025 IEEE International Conference on Acoustics, Speech and Signal Processing. (**CCF B**🎉)
@@ -74,14 +80,17 @@ If you are passionate about exploration, you are welcome to join our research te
 
 
 # 🎖 Honors
-- Asia-Pacific AI Education Outstanding Young Scholar
-- CCF-Baidu Open Fund Scholar
+- Representative of Chinese Scientists at the ANSO China–Brazil Belt and Road Scientists Exchange Conference. 
+- Featured in a special report in **Scientific Chinese**.
+- Asia-Pacific AI Education Outstanding Young Scholar.
+- CCF-Baidu Open Fund Scholar.
 - Mozi special allowance for outstanding youth.(墨子杰出青年)
 - A Representative of the BRICS Young Scientists (One of 12 National Representatives).(金砖国家青年科学家代表)
 - Excellent Project Award of the Central Cyberspace Affairs Commission Innovation Program (1%).
 - Selected into the Xiaomi Young Talents Program.(小米青年学者)
 
 # 💡 Projects
+-  Funded Project of the Institute of Applied Physics and Computational Mathematics, Beijing. (主持)
 -  National Natural Science Foundation of China (Study on the Mechanism of Performance Shift and Pareto Efficiency Frontier of Large Models under Out-of-Distribution Generalization) (主持)
 -  Undertaking the special mission of the Chinese Academy of Sciences to seize the high ground in science and technology. 
 -  National Natural Science Foundation of China (T Department Comprehensive Research Special Project) (主持)
@@ -94,7 +103,8 @@ If you are passionate about exploration, you are welcome to join our research te
 
 
 # 💬 Invited Talks
-- *2024.11*, Invited to deliver a keynote speech on the security of multimodal models at the BRICS Young Scientists Forum (Sochi, Russia). 
+- 🇨🇳🇧🇷 *2026.11*, Invited to give a keynote speech at the China–Brazil Scientists Exchange Conference within the framework of the Belt and Road Initiative, as one of the three Chinese representatives. (Goiânia, Brazil)
+- 🇨🇳🇷🇺 *2024.11*, Invited to deliver a keynote speech on the security of multimodal models at the BRICS Young Scientists Forum (Sochi, Russia). 
 - *2023.05*, Invited to deliver a keynote report at the first Cybersecurity Innovation Forum (Wuhan, China).
 
 
