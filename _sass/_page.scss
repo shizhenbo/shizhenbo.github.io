@@ -66,9 +66,13 @@
     border-bottom: 1px solid $border-color;
   }
 
+  // p, li, dl {
+  //   font-size: 1em;
+  // }
   p, li, dl {
-    font-size: 1em;
-  }
+  font-size: 18px;
+  line-height: 1.6;
+}
 
   /* paragraph indents */
   p {
