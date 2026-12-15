@@ -103,8 +103,8 @@ If you are passionate about exploration, you are welcome to join our research te
 
 
 # 💬 Invited Talks
-- *2026.11*, Invited to give a keynote speech at the China–Brazil Scientists Exchange Conference within the framework of the Belt and Road Initiative, as one of the three Chinese representatives. (Goiânia, Brazil)
-- *2024.11*, Invited to deliver a keynote speech on the security of multimodal models at the BRICS Young Scientists Forum (Sochi, Russia). 
+- <img src="../images/CN.png" alt="China" style="display: inline-block; height: 22px; width: auto; vertical-align: middle; margin: 0 5px 0 0;" /> <img src="../images/Brazil.png" alt="Brazil" style="display: inline-block; height: 22px; width: auto; vertical-align: middle; margin: 0 8px 0 0;" /> *2026.11*, Invited to give a keynote speech at the China–Brazil Scientists Exchange Conference within the framework of the Belt and Road Initiative, as one of the three Chinese representatives. (Goiânia, Brazil)
+- <img src="../images/CN.png" alt="China" style="display: inline-block; height: 22px; width: auto; vertical-align: middle; margin: 0 5px 0 0;" /> <img src="../images/russia.png" alt="Russia" style="display: inline-block; height: 22px; width: auto; vertical-align: middle; margin: 0 8px 0 0;" /> *2024.11*, Invited to deliver a keynote speech on the security of multimodal models at the BRICS Young Scientists Forum (Sochi, Russia). 
 - *2023.05*, Invited to deliver a keynote report at the first Cybersecurity Innovation Forum (Wuhan, China).
 
 
