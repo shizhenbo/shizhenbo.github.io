@@ -414,3 +414,25 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+
+
+.page__content #-projects + ul {
+  padding-left: 30px;
+  list-style-position: outside;
+
+  > li {
+    display: list-item;
+    list-style-type: disc;
+
+    &::marker {
+      color: #000;
+    }
+  }
+}
+
+
+
+
+
+
